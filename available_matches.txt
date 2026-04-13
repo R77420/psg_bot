@@ -1,0 +1,8 @@
+# Matchs disponibles — copie le match_slug dans ton CSV
+# Format CSV : email,password,match_slug,category,max_price,quantity
+
+Liverpool                      | paris-vs-liverpool-1
+Lorient                        | paris-vs-lorient
+Lyon                           | paris-vs-lyon-2
+Nantes                         | paris-vs-nantes-2
+paris-sg-vs-brest              | paris-sg-vs-brest

@@ -1,0 +1,285 @@
+{
+  "cookies": [
+    {
+      "name": "QueueITAccepted-SDFrts345E-V3_psg00",
+      "value": "EventId%3Dpsg00%26RedirectType%3Dsafetynet%26IssueTime%3D1776020357%26Hash%3D590760cb2b0661ab4b02d170931dfcbe75ad9171a4c53d8a47b688dc3e1b4747",
+      "domain": "billetterie.psg.fr",
+      "path": "/",
+      "expires": 1776106757.806716,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PHPSESSID",
+      "value": "hugvenek8igfabjompc4dot75g",
+      "domain": "billetterie.psg.fr",
+      "path": "/",
+      "expires": 1778612358.1058,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "hapQit",
+      "value": "new",
+      "domain": "billetterie.psg.fr",
+      "path": "/",
+      "expires": 1776020900.090157,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "uXPfHj7mzbOLl1onpSxnzy_YuaQWn41fW4FC0wqIPdE-1776020358-1.2.1.1-FhGWMxZiv2uwnWwN66EO_3M4sM0uVLR6I9eLmWPwFI125h6oB2sTQb_GocJWYvyIryC8.aDFt9FOcBJIj5mu5t4NxplPsDvwqORs4DQQotPsHLg8RGdctF9sqKKDTdXaOA8EoNfzi51FH1nPqWOja1XBScVo0QcpyV_Ojuli8JoS3YuT7_BWGTLyGNKFaMtoxNwnsexSK4S63ABVr4P3ZQDtyT0MedHYLUnItZMIdNu3q5u9_fKWczCEfgLPgljPDpR7g59yp5qAeFgfC9gs4hnpdxlnu0Ca9uYyzActDVG65bh32JC.EU07tUhilpQetmVz_wlVoyPBd.CDklKhuw",
+      "domain": ".billetterie.psg.fr",
+      "path": "/",
+      "expires": 1807556358.512644,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "didomi_token",
+      "value": "eyJ1c2VyX2lkIjoiMTlkODMxMDAtNTlkMy02OGQzLWEzNjktMzI3NTE5ZGRjZjcxIiwiY3JlYXRlZCI6IjIwMjYtMDQtMTJUMTg6NTk6MTguNTU3WiIsInVwZGF0ZWQiOiIyMDI2LTA0LTEyVDE4OjU5OjIwLjMzNloiLCJ2ZW5kb3JzIjp7ImVuYWJsZWQiOlsiZ29vZ2xlIiwiYzpob3RqYXIiLCJjOmxpbmtlZGluLVFBUEhuelpNIiwiYzpwYXJpc3NhaW4tOVViQlZLVTIiLCJjOm5vaWJ1LTZQOFVQVWFWIiwiYzphYnRhc3R5Mi1pempKUk1FaSIsImM6Z29vZ2xlYW5hLTRUWG5KaWdSIiwiYzpidWdzbmFnIiwiYzp1c2FiaWxsYSIsImM6d29uZGVycHVzaCIsImM6c3RyZWFtYW1nLVptOVBqMjRkIiwiYzpnb29nbGVhbmEtVXg2NmVkWHkiLCJjOmR5bmF0cmFjZS1wVTlScldoYiIsImM6ZGlkb21pLWliRzcyZWRVIiwiYzpnb29nbGVhZC1tbVJXelRjYSIsImM6YWthbWFpLUJqZTZoVDIyIiwiYzpjYXJ0c2d1cnUtY0FaeHRhNjYiLCJjOnNtYXJ0dHJpYi1MVVJQZDJlYyIsImM6YnJldm8ta2t0Qm5iVmsiLCJjOnNvamVybmluYy0yeHBjR1A2TSJdfSwicHVycG9zZXMiOnsiZW5hYmxlZCI6WyJjcmVhdGVfYWRzX3Byb2ZpbGUiLCJjcmVhdGVfY29udGVudF9wcm9maWxlIiwibWFya2V0aW5nIiwiYWR2ZXJ0aXNpbmciLCJhbmFseXRpY3NfdHJhY2tpbmciLCJtZWFzdXJldGUtRUVhMnRyRWIiLCJhbmFseXNpc2EtaGRBVXhIOUMiXX0sInZlbmRvcnNfbGkiOnsiZW5hYmxlZCI6WyJnb29nbGUiLCJjOmNhcnRzZ3VydS1jQVp4dGE2NiJdfSwicHVycG9zZXNfbGkiOnsiZW5hYmxlZCI6WyJjcmVhdGVfYWRzX3Byb2ZpbGUiLCJjcmVhdGVfY29udGVudF9wcm9maWxlIl19LCJ2ZXJzaW9uIjoyLCJhYyI6IkFGbUFDQUZrLkFGbUFDQUZrIn0=",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1791831560,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "euconsent-v2",
+      "value": "CQijMUAQijMUAAHABBENCZFgAP_gAELAAAqIF5wAwAVABbAXmBecAIAFQC8wAAAA.f_wADVgAAAAA",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1791831560,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1013626862.1776020361",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1810580596.264521,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1776020360586.798515276210597508",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1783796598,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "FPID",
+      "value": "FPID2.2.RvMG%2FTLk7ckxQJzF4q%2BIA8Bkn7mEwaZ1ulH9lK52Zts%3D.1776020361",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1810580598.238356,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "FPLC",
+      "value": "tB4vtSHHwRF5buYGBazQHKlRtVaes5irkvwwWAR9dr03szlIeZjRqnz%2FK1bKKECCUOEXhoSClMTLm2cP%2F2hcEEdggQcD7T9%2BR5oxzt8dcouASTKWDhNDAfXTZFdvEg%3D%3D",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1776092360.622692,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_hjSessionUser_3590153",
+      "value": "eyJpZCI6IjA2NWQyYzJmLTc4ZmYtNWEzZi1iZjc4LTAyNDQ2MWMwY2NjNCIsImNyZWF0ZWQiOjE3NzYwMjAzNjA2NTYsImV4aXN0aW5nIjp0cnVlfQ==",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1807556596,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bcookie",
+      "value": "\"v=2&10380e82-8360-4875-8af7-a410fb6180a0\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1807556360.661682,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "li_gc",
+      "value": "MTswOzE3NzYwMjAzNjA7MjswMjEQBM+U5B9JAvXVedDuNDQPvEXaL6+F6VAXSGFN6GSB/g==",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1791572360.661714,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lidc",
+      "value": "\"b=OGST01:s=O:r=O:a=O:p=O:g=3820:u=1:x=1:i=1776020360:t=1776106760:v=2:sig=AQFYkf8Nxm1dwh1Y-qY_jiYZddmEHGmD\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1776106760.661733,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjSession_3590153",
+      "value": "eyJpZCI6ImQ2MDhlYjEzLWFhNmYtNDBlOS05MTI4LWNjNDVlNTc1YTk1NCIsImMiOjE3NzYwMjAzNjA2NTYsInMiOjEsInIiOjEsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MH0=",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1776022160,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "oW.8sNSkW_mg0X4eH9nmhuAVL1dOkPieLEAyWZXw5YI-1776020361-1.2.1.1-33s2dL1XIcnfa7xL.af9qt0ZA59nZnGJTOKBdU2WK0A6rMNR.zg6q1fJvp737SuNioE5fuDnNNAvmpvEw2rMucr69cOC2n9Gn5mj5leFbVOjuioTu7ogGUjSG5Vhqr.CdKACRHD_7i_8_jZjKbInGjUEo2Zpr2YVpjLv73eVWPfQuzzVNrysCf8nSzUDyVxIcnB469g66dmocxfzo9iitHL5dxrZAUoS8rvdOu.vL_.OuDLayReu2kfZVpsP_in7ZLWOQzTjApnLs.BuGeI0EVqwF4rgRmqu_A39o1QI1J7GRwS.NTmwlvr_hstTGIr69Si6nV3jWkvKWceiddJKQA",
+      "domain": ".myaccount.psg.fr",
+      "path": "/",
+      "expires": 1807556361.39254,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "2WAdFJsDBtm8h2ZEr4Aj5vnnNRkIO.N.InhIeCUgi.g-1776020361.3897228-1.0.1.1-EWRprI1VC1rJ1thQsalR_wfJq8norVewXOkBrWoW30QtWEdJFt5uqJ40Rl91oOEfyt3uECSfh4GEzraXtFT6SvVklibP1VKQaTXHPyY0b6CSbyXdxthcNnLnmkrUUJrK",
+      "domain": ".myaccount.psg.fr",
+      "path": "/",
+      "expires": 1776022161.392606,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PHPSESSID",
+      "value": "n7o32nhf452hurima8s40ns4ru",
+      "domain": "myaccount.psg.fr",
+      "path": "/",
+      "expires": 1778612364.181064,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_hjHasCachedUserAttributes",
+      "value": "true",
+      "domain": "billetterie.psg.fr",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjUserAttributesHash",
+      "value": "38fdf8042110a386b513c297f3347bdc",
+      "domain": "billetterie.psg.fr",
+      "path": "/",
+      "expires": 1776020716,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SERVERID",
+      "value": "hpraccweb1",
+      "domain": "myaccount.psg.fr",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_hjHasCachedUserAttributes",
+      "value": "true",
+      "domain": "myaccount.psg.fr",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjUserAttributesHash",
+      "value": "38fdf8042110a386b513c297f3347bdc",
+      "domain": "myaccount.psg.fr",
+      "path": "/",
+      "expires": 1776020710,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_Y5W9C4LK9P",
+      "value": "GS2.1.s1776020361$o1$g1$t1776020590$j57$l0$h0",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1810580590.240936,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SERVERID",
+      "value": "hprbfrweb1|advse|advsa",
+      "domain": "billetterie.psg.fr",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ABTastySession",
+      "value": "mrasn=&lp=https%253A%252F%252Fbilletterie.psg.fr%252Ffr%252F",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1776022398,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ABTasty",
+      "value": "uid=k221zpkxkbmdk18t&fst=1776020360564&pst=-1&cst=1776020360564&ns=1&pvt=14&pvis=14&th=",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1810148360,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_6FQ7C0K61J",
+      "value": "GS2.1.s1776020360$o1$g1$t1776020598$j46$l0$h523866469",
+      "domain": ".psg.fr",
+      "path": "/",
+      "expires": 1810580598.114551,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "timestamp": 1776020604.4866185
+}

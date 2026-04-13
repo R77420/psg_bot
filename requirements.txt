@@ -1,0 +1,7 @@
+curl-cffi==0.7.3
+playwright==1.44.0
+rich==13.7.1
+python-dotenv==1.0.1
+pydantic-settings==2.3.0
+pydantic==2.7.1
+cryptography==42.0.8
